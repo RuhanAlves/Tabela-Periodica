@@ -1,0 +1,153 @@
+.numeros td{
+vertical-align: middle;
+text-align: center;
+
+}
+table{
+    width: 100%;
+    height: 100vh;
+    border-collapse: collapse;
+    margin-left: 2.5%;
+}
+td{
+    width: 5%;
+    height: 8vh;
+}
+.Gases_Nobres{
+background-color: rgb(64, 64, 255);
+border: 2px solid;
+}
+.Halogênios{
+    background-color: rgb(80, 121, 255);
+    border: 2px solid;
+
+}
+.Metais_de_transição{
+    background-color: rgb(201, 89, 70);
+    border: 2px solid ;
+
+}
+.Actinídeos{
+    background-color: rgba(255, 163, 243, 0.699);
+    border: 2px solid;
+
+}
+.Não_metais{
+    background-color: #99d145;
+    border: 2px solid;
+}
+.Semimetais{
+    background-color: rgb(98, 184, 98);
+    border: 2px solid;
+
+}
+.Metais_alcalino-terrosos{
+    background-color: rgba(134, 66, 197, 0.89);
+    border: 2px solid;
+    
+
+}
+.Metais_alcalinos{
+    background-color: rgba(223, 151, 17, 0.808);
+    border: 2px solid;
+
+}
+.Outros_metais{
+    background-color: rgba(80, 120, 172, 0.699);
+    border: 2px solid;
+
+}
+.Lantanídeos{
+    background-color: rgb(124, 223, 198);
+    border: 2px solid;
+
+}
+body{
+    background-color: rgba(255, 255, 255, 0.966);
+    margin: 0%;
+}
+.nmm{
+    width: 30%;
+    height: 30%;
+    background-color: #99d145;
+    border: 1px solid;
+    margin-left: 60%;
+    display: inline-block;
+}
+.ma{
+    width: 30%;
+    height: 30%;
+    background-color: rgba(223, 151, 17, 0.808);
+    border: 1px solid;
+    margin-left: 60%;
+    display: inline-block;
+}
+.mt{
+    width: 30%;
+    height: 30%;
+    background-color: rgb(201, 89, 70);
+    border: 1px solid;
+    margin-left: 60%;
+    display: inline-block;
+}
+.sm{
+   width: 30%;
+    height: 30%;
+    background-color: rgb(98, 184, 98);
+    border: 1px solid;
+    margin-left: 60%;
+    display: inline-block; 
+}
+.hg{
+    width: 30%;
+    height: 30%;
+    background-color: rgb(80, 121, 255);
+    border: 1px solid;
+    margin-left: 60%;
+    display: inline-block; 
+}
+.at{
+    width: 30%;
+    height: 30%;
+    background-color: rgba(255, 163, 243, 0.699);
+    border: 1px solid;
+    margin-left: 60%;
+    display: inline-block; 
+}
+.lt{
+    width: 30%;
+    height: 30%;
+    background-color: rgb(124, 223, 198);
+    border: 1px solid;
+    margin-left: 60%;
+    display: inline-block; 
+}
+.gn{
+    width: 30%;
+    height: 30%;
+    background-color: rgb(64, 64, 255);
+    border: 1px solid;
+    margin-left: 60%;
+    display: inline-block; 
+}
+.ot{
+    width: 30%;
+    height: 30%;
+    background-color: rgba(80, 120, 172, 0.699);
+    border: 1px solid;
+    margin-left: 60%;
+    display: inline-block; 
+}
+.ma-t{
+    width: 30%;
+    height: 30%;
+    background-color: rgba(134, 66, 197, 0.89);
+    border: 1px solid;
+    margin-left: 60%;
+    display: inline-block; 
+}
+.tp {
+    text-align: center;
+    text-size-adjust: initial;
+    font-size: 40px;
+}
